@@ -106,8 +106,8 @@ All tables are loaded into the `public` schema using `if_exists="replace"` and `
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Robin6551/retail-etl-project.git
-cd retail-etl-project
+git clone https://github.com/<your-username>/Retail_ETL.git
+cd Retail_ETL
 ```
 
 ### 2. Install dependencies
@@ -176,15 +176,4 @@ python main.py
 
 Because `etl/extract.py` resolves `data/` relative to its own file location (`Path(__file__).resolve().parent.parent / "data"`), this works regardless of your current working directory.
 
----
-
-## Author
-
-**Robin**
-- GitHub: [@Robin6551](https://github.com/Robin6551)
-- Location: UAE
-- Stack: Python | SQL | PostgreSQL | Power BI | Excel
-
----
-
-*This project is part of my data engineering portfolio built through self-directed learning.*
+Built as a personal data engineering project to practice modular ETL pipelines, star-schema modeling, and PostgreSQL data warehousing in Python.
